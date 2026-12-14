@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4087 >>
+stream
+BT /F2 18 Tf 54.0 780.0 Td (MIN KHANT) Tj ET
+BT /F2 10.5 Tf 54.0 756.5 Td (Software Engineering Student | Full-Stack Developer) Tj ET
+BT /F1 9.5 Tf 54.0 740.5 Td (Singapore  |  +65 8933 4249  |  kmin36543@gmail.com) Tj ET
+BT /F1 9.5 Tf 54.0 725.5 Td (LinkedIn: https://www.linkedin.com/in/minkhantmk/  |  GitHub: https://github.com/Purebloodhuman) Tj ET
+0.75 w 0.8 0.8 0.84 RG 54.0 704.5 m 541.0 704.5 l S 0 0 0 rg
+BT /F2 11 Tf 54.0 688.5 Td (PROFESSIONAL SUMMARY) Tj ET
+BT /F1 9.5 Tf 54.0 672.0 Td (Motivated Year 2 Information Technology student at Singapore Polytechnic specialising in) Tj ET
+BT /F1 9.5 Tf 54.0 658.5 Td (Software Engineering \(GPA 3.81/4.00\), with hands-on experience in full-stack web development,) Tj ET
+BT /F1 9.5 Tf 54.0 645.0 Td (relational database design, and software testing. Skilled in JavaScript, TypeScript, React,) Tj ET
+BT /F1 9.5 Tf 54.0 631.5 Td (Node.js, Express.js, and SQL databases, leveraging AI-assisted development tools to build) Tj ET
+BT /F1 9.5 Tf 54.0 618.0 Td (reliable, user-focused applications. Seeking a Software Engineering or Full-Stack IT) Tj ET
+BT /F1 9.5 Tf 54.0 604.5 Td (internship in Singapore.) Tj ET
+BT /F2 11 Tf 54.0 583.0 Td (EDUCATION) Tj ET
+BT /F2 10 Tf 54.0 566.5 Td (Singapore Polytechnic  |  Singapore) Tj ET
+BT /F1 9.5 Tf 54.0 551.0 Td (Diploma in Information Technology \(Specialisation: Software Engineering\)  |  GPA: 3.81 / 4.00) Tj ET
+BT /F1 9.5 Tf 54.0 536.0 Td (Relevant Coursework: Web Application Development, Software Engineering, Database Management,) Tj ET
+BT /F1 9.5 Tf 54.0 522.5 Td (Software Testing, and Agile Software Development.) Tj ET
+BT /F2 11 Tf 54.0 501.0 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 9.5 Tf 54.0 484.5 Td (Programming Languages: JavaScript, TypeScript, Python, Java, SQL, HTML, CSS) Tj ET
+BT /F1 9.5 Tf 54.0 469.0 Td (Frameworks & Technologies: React.js, Next.js, Node.js, Express.js, Django, Tailwind CSS, REST) Tj ET
+BT /F1 9.5 Tf 54.0 455.5 Td (APIs) Tj ET
+BT /F1 9.5 Tf 54.0 440.0 Td (Databases: MySQL, PostgreSQL) Tj ET
+BT /F1 9.5 Tf 54.0 424.5 Td (Development Tools: Git, GitHub, VS Code, Postman, Playwright) Tj ET
+BT /F1 9.5 Tf 54.0 409.0 Td (Software Development: Agile/Scrum, Software Testing, Debugging, Database Design, AI-Assisted) Tj ET
+BT /F1 9.5 Tf 54.0 395.5 Td (Development) Tj ET
+BT /F2 11 Tf 54.0 374.0 Td (ACADEMIC & PERSONAL PROJECTS) Tj ET
+BT /F2 10 Tf 54.0 357.5 Td (EcoQuest - Full-Stack Gamified Wellness Platform) Tj ET
+BT /F1 9 Tf 54.0 342.0 Td (Academic Project  |  JavaScript, Node.js, Express.js, MySQL, HTML, CSS  |  github.com/Purebloodhuman/EcoQuest) Tj ET
+BT /F1 9.5 Tf 64.0 327.5 Td (- Developed a full-stack web application featuring habit tracking, gamification, a virtual) Tj ET
+BT /F1 9.5 Tf 64.0 314.0 Td (  shop, and an administrative dashboard.) Tj ET
+BT /F1 9.5 Tf 64.0 299.0 Td (- Implemented RESTful APIs, database operations, JWT authentication, and role-based access) Tj ET
+BT /F1 9.5 Tf 64.0 285.5 Td (  control, applying secure software engineering practices.) Tj ET
+BT /F1 9.5 Tf 64.0 270.5 Td (- Designed interactive user interfaces and integrated front-end functionality with back-end) Tj ET
+BT /F1 9.5 Tf 64.0 257.0 Td (  services.) Tj ET
+BT /F2 10 Tf 54.0 237.0 Td (AI SRT Translator - AI-Powered Subtitle Translation Web Application) Tj ET
+BT /F1 9 Tf 54.0 221.5 Td (AI-Assisted Personal Project  |  React, JavaScript, Tailwind CSS, Gemini API  |  github.com/Purebloodhuman/AI_srt_translator) Tj ET
+BT /F1 9.5 Tf 64.0 207.0 Td (- Leveraged AI-assisted coding tools to develop a React-based web application integrating) Tj ET
+BT /F1 9.5 Tf 64.0 193.5 Td (  Google Gemini AI for automated multilingual subtitle translation.) Tj ET
+BT /F1 9.5 Tf 64.0 178.5 Td (- Built interactive subtitle editing features including video synchronisation, timestamp) Tj ET
+BT /F1 9.5 Tf 64.0 165.0 Td (  adjustments, and side-by-side editing.) Tj ET
+BT /F1 9.5 Tf 64.0 150.0 Td (- Incorporated translation caching, API request batching, and list virtualisation to improve) Tj ET
+BT /F1 9.5 Tf 64.0 136.5 Td (  efficiency and user experience.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4535
+%%EOF
