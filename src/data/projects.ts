@@ -4,7 +4,7 @@ export interface ProjectChallenge {
 }
 
 export interface ProjectItem {
-  slug: "ecoquest" | "ai-srt-translator";
+  slug: "ecoquest" | "cuelingo-studio";
   index: string;
   title: string;
   tagline: string;
@@ -70,49 +70,49 @@ export const projects: ProjectItem[] = [
     ],
   },
   {
-    slug: "ai-srt-translator",
+    slug: "cuelingo-studio",
     index: "02",
-    title: "AI SRT Translator",
-    tagline: "AI-Powered Subtitle Translation Web Application",
-    category: "AI-Assisted Personal Project",
-    year: "2025",
+    title: "CueLingo Studio",
+    tagline: "AI-Powered Subtitle Translation & Editing Studio",
+    category: "Personal Project · Successor to AI SRT Translator",
+    year: "2026",
     summary:
-      "A React web application integrating Google Gemini AI for automated multilingual subtitle translation with synchronized video playback and performance optimization.",
-    stack: ["React", "JavaScript", "Tailwind CSS", "Gemini API"],
-    githubUrl: "https://github.com/Purebloodhuman/AI_srt_translator",
+      "A browser-based SRT translation and editing studio powered by Google's Gemini API—featuring atomic IndexedDB session storage, fault-tolerant batch recovery, local video preview, and a virtualized editor.",
+    stack: ["React", "Vite", "Tailwind CSS", "Gemini API", "IndexedDB", "Vitest"],
+    githubUrl: "https://github.com/Purebloodhuman/cuelingo-studio",
     overview:
-      "Translating long `.srt` subtitle files manually is slow and error-prone—especially when preserving strict timestamp formatting and natural pacing across languages. AI SRT Translator pairs Google Gemini AI with an interactive side-by-side workspace and synchronized video preview so creators can translate, inspect, and refine subtitles quickly.",
-    role: "Creator & Frontend Engineer — React UI, Gemini API Pipeline & Performance Tuning",
+      "CueLingo Studio is the rebuilt successor to AI SRT Translator, designed for translating and refining feature-length `.srt` subtitle files directly in the browser without a backend. It pairs Google's Gemini API (`@google/genai`) with character-based batching, short-phrase deduplication, local video preview via generated WebVTT tracks, atomic IndexedDB persistence, and automated regression tests.",
+    role: "Creator & Full-Stack Frontend Engineer — Translation Engine, Storage Architecture, Editor UX & Test Suite",
     highlights: [
-      "Integrated Google Gemini AI to translate parsed SRT subtitle blocks accurately across multiple languages while preserving cue structure.",
-      "Built interactive subtitle editing features including live video synchronization, timestamp shifting/adjustments, and side-by-side original vs. translated views.",
-      "Implemented translation caching to avoid redundant API calls for repeated phrases and re-runs.",
-      "Designed API request batching to respect rate limits and preserve cross-line dialogue context.",
-      "Applied list virtualization to keep editing smooth even on feature-length subtitle files with thousands of cues.",
+      "Built a configurable Gemini translation engine supporting custom languages/models, pre-flight model checks, multi-key rate limiting (RPM & concurrency), and an optional 'Keep names in English' control.",
+      "Engineered incremental batch delivery with recovery sweeps and selective retry of unfinished or interrupted cues without overwriting completed translations.",
+      "Upgraded persistence from whole-session localStorage snapshots to atomic IndexedDB session writes (`idb`) with multi-tab stale-save conflict detection, while keeping API keys strictly in memory.",
+      "Built a virtualized side-by-side subtitle editor (`react-virtuoso`) with local HTML5 video sync (WebVTT), click-to-seek cues, find/replace, pre-translation text cleaning, and range timestamp shifting.",
+      "Added an automated Vitest + React Testing Library + `fake-indexeddb` test suite plus a virtual-clock CLI throughput simulator (`scripts/test_engine.js`).",
     ],
     architecture: [
-      "Client-side SRT parser and serializer preserving exact sequence numbering, `HH:MM:SS,mmm` timecodes, and multi-line cue formatting.",
-      "Batched Gemini API translation pipeline with chunked requests, in-memory/local caching, and resilient error handling.",
-      "Virtualized React subtitle table synchronized with HTML5 video timeupdate events for instant click-to-seek review.",
+      "Modular React 19 + Vite SPA separating translation engine utilities (`lib/` for batching, prompts, rate limiting, recovery, and SRT parsing), lifecycle hooks (`hooks/`), and reducer-driven state (`context/`).",
+      "Client-first privacy model: subtitle sessions autosave locally in IndexedDB with revision guards, local video bytes never leave the browser, and Gemini API keys remain memory-only.",
+      "Virtualized list rendering via `react-virtuoso` paired with an in-memory WebVTT track generator so large subtitle tracks edit smoothly alongside synchronized video playback.",
     ],
     challenges: [
       {
         challenge:
-          "Translating hundreds or thousands of subtitle cues one-by-one hits API rate limits, slows down UX, and loses conversational context.",
+          "Whole-session localStorage writes risked data loss on large files or concurrent tabs, and storing API keys in persistent browser storage posed a security risk.",
         solution:
-          "Grouped cues into context-preserving batches with structured response mapping and added a translation cache so identical or previously translated cues resolve instantaneously.",
+          "Migrated session persistence to atomic IndexedDB writes with revision conflict protection that warns stale tabs before overwriting newer work, and isolated API keys strictly to runtime memory.",
       },
       {
         challenge:
-          "Rendering thousands of editable subtitle rows simultaneously caused DOM lag and sluggish scrolling.",
+          "Translating thousands of cues efficiently while respecting Gemini API rate limits, avoiding redundant requests, and recovering cleanly from partial failures.",
         solution:
-          "Integrated list virtualization so only visible cues mount in the DOM, maintaining crisp 60fps scrolling and instant inline edits.",
+          "Implemented character-based batching with nearby dialogue context, short-phrase deduplication (preserving case and line breaks), configurable per-project RPM/concurrency caps, and incremental results with selective retry.",
       },
     ],
     metrics: [
-      { label: "AI Engine", value: "Google Gemini API" },
-      { label: "Rendering", value: "Virtualized List" },
-      { label: "Optimization", value: "Batching + Cache" },
+      { label: "AI Pipeline", value: "Batching + Recovery" },
+      { label: "Persistence", value: "Atomic IndexedDB" },
+      { label: "Editor & QA", value: "Virtualized + Vitest" },
     ],
   },
 ];

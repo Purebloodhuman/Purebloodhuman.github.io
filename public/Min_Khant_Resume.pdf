@@ -15,7 +15,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 6 0 obj
-<< /Length 4087 >>
+<< /Length 4186 >>
 stream
 BT /F2 18 Tf 54.0 780.0 Td (MIN KHANT) Tj ET
 BT /F2 10.5 Tf 54.0 756.5 Td (Software Engineering Student | Full-Stack Developer) Tj ET
@@ -51,14 +51,14 @@ BT /F1 9.5 Tf 64.0 299.0 Td (- Implemented RESTful APIs, database operations, JW
 BT /F1 9.5 Tf 64.0 285.5 Td (  control, applying secure software engineering practices.) Tj ET
 BT /F1 9.5 Tf 64.0 270.5 Td (- Designed interactive user interfaces and integrated front-end functionality with back-end) Tj ET
 BT /F1 9.5 Tf 64.0 257.0 Td (  services.) Tj ET
-BT /F2 10 Tf 54.0 237.0 Td (AI SRT Translator - AI-Powered Subtitle Translation Web Application) Tj ET
-BT /F1 9 Tf 54.0 221.5 Td (AI-Assisted Personal Project  |  React, JavaScript, Tailwind CSS, Gemini API  |  github.com/Purebloodhuman/AI_srt_translator) Tj ET
-BT /F1 9.5 Tf 64.0 207.0 Td (- Leveraged AI-assisted coding tools to develop a React-based web application integrating) Tj ET
-BT /F1 9.5 Tf 64.0 193.5 Td (  Google Gemini AI for automated multilingual subtitle translation.) Tj ET
-BT /F1 9.5 Tf 64.0 178.5 Td (- Built interactive subtitle editing features including video synchronisation, timestamp) Tj ET
-BT /F1 9.5 Tf 64.0 165.0 Td (  adjustments, and side-by-side editing.) Tj ET
-BT /F1 9.5 Tf 64.0 150.0 Td (- Incorporated translation caching, API request batching, and list virtualisation to improve) Tj ET
-BT /F1 9.5 Tf 64.0 136.5 Td (  efficiency and user experience.) Tj ET
+BT /F2 10 Tf 54.0 237.0 Td (CueLingo Studio - AI-Powered Subtitle Translation & Editing Studio) Tj ET
+BT /F1 9 Tf 54.0 221.5 Td (Personal Project  |  React, Vite, Tailwind CSS, Gemini API, IndexedDB, Vitest  |  github.com/Purebloodhuman/cuelingo-studio) Tj ET
+BT /F1 9.5 Tf 64.0 207.0 Td (- Built a browser-based SRT translation and editing studio integrating Google's Gemini API) Tj ET
+BT /F1 9.5 Tf 64.0 193.5 Td (  with character-based batching, short-phrase deduplication, and multi-key rate limiting.) Tj ET
+BT /F1 9.5 Tf 64.0 178.5 Td (- Migrated session persistence to atomic IndexedDB writes with multi-tab conflict protection) Tj ET
+BT /F1 9.5 Tf 64.0 165.0 Td (  while keeping user API keys strictly in memory, plus incremental batch recovery.) Tj ET
+BT /F1 9.5 Tf 64.0 150.0 Td (- Engineered a virtualized side-by-side subtitle editor with local WebVTT video preview,) Tj ET
+BT /F1 9.5 Tf 64.0 136.5 Td (  range timestamp shifting, and automated Vitest regression coverage.) Tj ET
 endstream
 endobj
 xref
@@ -73,5 +73,5 @@ xref
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-4535
+4634
 %%EOF

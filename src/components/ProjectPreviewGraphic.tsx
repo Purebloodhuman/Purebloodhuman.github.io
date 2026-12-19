@@ -1,5 +1,5 @@
 interface ProjectPreviewGraphicProps {
-  slug: "ecoquest" | "ai-srt-translator";
+  slug: "ecoquest" | "cuelingo-studio";
 }
 
 export function ProjectPreviewGraphic({ slug }: ProjectPreviewGraphicProps) {
@@ -135,7 +135,7 @@ export function ProjectPreviewGraphic({ slug }: ProjectPreviewGraphicProps) {
             <span className="h-2 w-2 rounded-full bg-[var(--color-border)]" />
             <span className="h-2 w-2 rounded-full bg-[var(--color-border)]" />
             <span className="ml-2 font-mono text-[10px] text-[var(--color-muted-foreground)]">
-              episode_01.srt · EN → JA
+              cuelingo.studio · episode_01.srt
             </span>
           </div>
           <span className="rounded bg-[var(--color-accent)] px-2 py-0.5 font-mono text-[9px] font-medium text-white">
@@ -165,7 +165,7 @@ export function ProjectPreviewGraphic({ slug }: ProjectPreviewGraphicProps) {
               )}
             </div>
             <span className="font-mono text-[9px] text-[var(--color-muted-foreground)]">
-              SYNC
+              WEBVTT
             </span>
           </div>
         </div>
@@ -194,12 +194,12 @@ export function ProjectPreviewGraphic({ slug }: ProjectPreviewGraphicProps) {
           <div className="flex flex-col gap-2 p-3">
             <div className="flex items-center justify-between">
               <span className="font-mono text-[8px] uppercase tracking-wider text-[var(--color-muted-foreground)]">
-                Translated · Batch Cached
+                Translated · IndexedDB
               </span>
             </div>
             <div className="rounded border border-[var(--color-accent)]/40 bg-[var(--color-accent-soft)] p-2">
               <div className="font-mono text-[8px] text-[var(--color-accent)]">
-                #042 · CACHED
+                #042 · DEDUPED
               </div>
               <div className="mt-1 h-2 w-10/12 rounded bg-[var(--color-accent)]/55" />
               <div className="mt-1 h-2 w-3/5 rounded bg-[var(--color-accent)]/35" />
