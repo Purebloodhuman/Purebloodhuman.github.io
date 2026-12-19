@@ -6,72 +6,138 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R] >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 4186 >>
+<< /Length 7481 >>
 stream
-BT /F2 18 Tf 54.0 780.0 Td (MIN KHANT) Tj ET
-BT /F2 10.5 Tf 54.0 756.5 Td (Software Engineering Student | Full-Stack Developer) Tj ET
-BT /F1 9.5 Tf 54.0 740.5 Td (Singapore  |  +65 8933 4249  |  kmin36543@gmail.com) Tj ET
-BT /F1 9.5 Tf 54.0 725.5 Td (LinkedIn: https://www.linkedin.com/in/minkhantmk/  |  GitHub: https://github.com/Purebloodhuman) Tj ET
-0.75 w 0.8 0.8 0.84 RG 54.0 704.5 m 541.0 704.5 l S 0 0 0 rg
-BT /F2 11 Tf 54.0 688.5 Td (PROFESSIONAL SUMMARY) Tj ET
-BT /F1 9.5 Tf 54.0 672.0 Td (Motivated Year 2 Information Technology student at Singapore Polytechnic specialising in) Tj ET
-BT /F1 9.5 Tf 54.0 658.5 Td (Software Engineering \(GPA 3.81/4.00\), with hands-on experience in full-stack web development,) Tj ET
-BT /F1 9.5 Tf 54.0 645.0 Td (relational database design, and software testing. Skilled in JavaScript, TypeScript, React,) Tj ET
-BT /F1 9.5 Tf 54.0 631.5 Td (Node.js, Express.js, and SQL databases, leveraging AI-assisted development tools to build) Tj ET
-BT /F1 9.5 Tf 54.0 618.0 Td (reliable, user-focused applications. Seeking a Software Engineering or Full-Stack IT) Tj ET
-BT /F1 9.5 Tf 54.0 604.5 Td (internship in Singapore.) Tj ET
-BT /F2 11 Tf 54.0 583.0 Td (EDUCATION) Tj ET
-BT /F2 10 Tf 54.0 566.5 Td (Singapore Polytechnic  |  Singapore) Tj ET
-BT /F1 9.5 Tf 54.0 551.0 Td (Diploma in Information Technology \(Specialisation: Software Engineering\)  |  GPA: 3.81 / 4.00) Tj ET
-BT /F1 9.5 Tf 54.0 536.0 Td (Relevant Coursework: Web Application Development, Software Engineering, Database Management,) Tj ET
-BT /F1 9.5 Tf 54.0 522.5 Td (Software Testing, and Agile Software Development.) Tj ET
-BT /F2 11 Tf 54.0 501.0 Td (TECHNICAL SKILLS) Tj ET
-BT /F1 9.5 Tf 54.0 484.5 Td (Programming Languages: JavaScript, TypeScript, Python, Java, SQL, HTML, CSS) Tj ET
-BT /F1 9.5 Tf 54.0 469.0 Td (Frameworks & Technologies: React.js, Next.js, Node.js, Express.js, Django, Tailwind CSS, REST) Tj ET
-BT /F1 9.5 Tf 54.0 455.5 Td (APIs) Tj ET
-BT /F1 9.5 Tf 54.0 440.0 Td (Databases: MySQL, PostgreSQL) Tj ET
-BT /F1 9.5 Tf 54.0 424.5 Td (Development Tools: Git, GitHub, VS Code, Postman, Playwright) Tj ET
-BT /F1 9.5 Tf 54.0 409.0 Td (Software Development: Agile/Scrum, Software Testing, Debugging, Database Design, AI-Assisted) Tj ET
-BT /F1 9.5 Tf 54.0 395.5 Td (Development) Tj ET
-BT /F2 11 Tf 54.0 374.0 Td (ACADEMIC & PERSONAL PROJECTS) Tj ET
-BT /F2 10 Tf 54.0 357.5 Td (EcoQuest - Full-Stack Gamified Wellness Platform) Tj ET
-BT /F1 9 Tf 54.0 342.0 Td (Academic Project  |  JavaScript, Node.js, Express.js, MySQL, HTML, CSS  |  github.com/Purebloodhuman/EcoQuest) Tj ET
-BT /F1 9.5 Tf 64.0 327.5 Td (- Developed a full-stack web application featuring habit tracking, gamification, a virtual) Tj ET
-BT /F1 9.5 Tf 64.0 314.0 Td (  shop, and an administrative dashboard.) Tj ET
-BT /F1 9.5 Tf 64.0 299.0 Td (- Implemented RESTful APIs, database operations, JWT authentication, and role-based access) Tj ET
-BT /F1 9.5 Tf 64.0 285.5 Td (  control, applying secure software engineering practices.) Tj ET
-BT /F1 9.5 Tf 64.0 270.5 Td (- Designed interactive user interfaces and integrated front-end functionality with back-end) Tj ET
-BT /F1 9.5 Tf 64.0 257.0 Td (  services.) Tj ET
-BT /F2 10 Tf 54.0 237.0 Td (CueLingo Studio - AI-Powered Subtitle Translation & Editing Studio) Tj ET
-BT /F1 9 Tf 54.0 221.5 Td (Personal Project  |  React, Vite, Tailwind CSS, Gemini API, IndexedDB, Vitest  |  github.com/Purebloodhuman/cuelingo-studio) Tj ET
-BT /F1 9.5 Tf 64.0 207.0 Td (- Built a browser-based SRT translation and editing studio integrating Google's Gemini API) Tj ET
-BT /F1 9.5 Tf 64.0 193.5 Td (  with character-based batching, short-phrase deduplication, and multi-key rate limiting.) Tj ET
-BT /F1 9.5 Tf 64.0 178.5 Td (- Migrated session persistence to atomic IndexedDB writes with multi-tab conflict protection) Tj ET
-BT /F1 9.5 Tf 64.0 165.0 Td (  while keeping user API keys strictly in memory, plus incremental batch recovery.) Tj ET
-BT /F1 9.5 Tf 64.0 150.0 Td (- Engineered a virtualized side-by-side subtitle editor with local WebVTT video preview,) Tj ET
-BT /F1 9.5 Tf 64.0 136.5 Td (  range timestamp shifting, and automated Vitest regression coverage.) Tj ET
+0.060 0.070 0.090 rg BT /F2 20.0 Tf 48.0 788.0 Td (MIN KHANT) Tj ET
+0.320 0.360 0.420 rg BT /F2 9.5 Tf 294.6 792.0 Td (Software Engineering Student  |  Full-Stack Developer) Tj ET
+0.320 0.360 0.420 rg BT /F1 9.2 Tf 48.0 770.0 Td (Singapore   |   +65 8933 4249   |   ) Tj ET
+0.145 0.388 0.922 rg BT /F1 9.2 Tf 188.4 770.0 Td (kmin36543@gmail.com) Tj ET
+0.5 w 0.145 0.388 0.922 RG 188.4 768.4 m 285.7 768.4 l S
+0.060 0.070 0.090 rg BT /F2 9.0 Tf 48.0 756.0 Td (Portfolio:) Tj ET
+0.145 0.388 0.922 rg BT /F1 9.0 Tf 91.4 756.0 Td (purebloodhuman.github.io) Tj ET
+0.5 w 0.145 0.388 0.922 RG 91.4 754.4 m 196.5 754.4 l S
+0.320 0.360 0.420 rg BT /F1 9.0 Tf 196.5 756.0 Td (   |   ) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.0 Tf 214.0 756.0 Td (LinkedIn:) Tj ET
+0.145 0.388 0.922 rg BT /F1 9.0 Tf 258.6 756.0 Td (linkedin.com/in/minkhantmk) Tj ET
+0.5 w 0.145 0.388 0.922 RG 258.6 754.4 m 370.2 754.4 l S
+0.320 0.360 0.420 rg BT /F1 9.0 Tf 370.2 756.0 Td (   |   ) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.0 Tf 387.7 756.0 Td (GitHub:) Tj ET
+0.145 0.388 0.922 rg BT /F1 9.0 Tf 425.6 756.0 Td (github.com/Purebloodhuman) Tj ET
+0.5 w 0.145 0.388 0.922 RG 425.6 754.4 m 541.8 754.4 l S
+1.00 w 0.060 0.070 0.090 RG 48.0 745.0 m 547.0 745.0 l S
+0.145 0.388 0.922 rg BT /F2 10.5 Tf 48.0 725.0 Td (PROFESSIONAL SUMMARY) Tj ET
+0.65 w 0.850 0.870 0.900 RG 48.0 720.5 m 547.0 720.5 l S
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 48.0 706.5 Td (Motivated Year 2 Information Technology student at Singapore Polytechnic specialising in Software Engineering \(GPA) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 48.0 693.5 Td (3.81/4.00\), with hands-on experience in full-stack web development, relational database design, and automated software) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 48.0 680.5 Td (testing. Skilled in JavaScript, TypeScript, React, Next.js, Node.js, Express.js, and SQL databases, leveraging AI-assisted) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 48.0 667.5 Td (development workflows and LLM APIs to build reliable, user-focused applications. Seeking a Software Engineering or) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 48.0 654.5 Td (Full-Stack IT internship in Singapore.) Tj ET
+0.145 0.388 0.922 rg BT /F2 10.5 Tf 48.0 631.5 Td (EDUCATION) Tj ET
+0.65 w 0.850 0.870 0.900 RG 48.0 627.0 m 547.0 627.0 l S
+0.060 0.070 0.090 rg BT /F2 10.2 Tf 48.0 613.0 Td (Singapore Polytechnic) Tj ET
+0.320 0.360 0.420 rg BT /F1 9.2 Tf 464.5 613.0 Td (Singapore  |  Year 2) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.4 Tf 48.0 599.5 Td (Diploma in Information Technology  —  Specialisation: Software Engineering) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.4 Tf 469.9 599.5 Td (GPA: 3.81 / 4.00) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.1 Tf 48.0 586.0 Td (Relevant Coursework:) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.1 Tf 151.4 586.0 Td (Web Application Development, Software Engineering, Database Management, Software Testing,) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.1 Tf 48.0 572.9 Td (and Agile Software Development.) Tj ET
+0.145 0.388 0.922 rg BT /F2 10.5 Tf 48.0 549.8 Td (TECHNICAL SKILLS) Tj ET
+0.65 w 0.850 0.870 0.900 RG 48.0 545.3 m 547.0 545.3 l S
+0.060 0.070 0.090 rg BT /F2 9.1 Tf 48.0 531.3 Td (Programming Languages:) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.1 Tf 168.2 531.3 Td (JavaScript, TypeScript, Python, Java, SQL, HTML, CSS) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.1 Tf 48.0 518.2 Td (Frameworks & Technologies:) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.1 Tf 182.8 518.2 Td (React.js, Next.js, Vite, Node.js, Express.js, Django, Tailwind CSS, REST APIs) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.1 Tf 48.0 505.1 Td (Databases & Storage:) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.1 Tf 150.8 505.1 Td (MySQL, PostgreSQL, IndexedDB) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.1 Tf 48.0 492.0 Td (Tools & Testing:) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.1 Tf 125.0 492.0 Td (Git, GitHub, VS Code, Postman, Playwright, Vitest) Tj ET
+0.060 0.070 0.090 rg BT /F2 9.1 Tf 48.0 478.9 Td (Software Engineering:) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.1 Tf 151.4 478.9 Td (Agile/Scrum, Automated Testing, Debugging, Database Design, AI-Assisted Development) Tj ET
+0.145 0.388 0.922 rg BT /F2 10.5 Tf 48.0 455.8 Td (ACADEMIC & PERSONAL PROJECTS) Tj ET
+0.65 w 0.850 0.870 0.900 RG 48.0 451.3 m 547.0 451.3 l S
+0.060 0.070 0.090 rg BT /F2 10.2 Tf 48.0 437.3 Td (CueLingo Studio) Tj ET
+0.320 0.360 0.420 rg BT /F1 9.5 Tf 131.7 437.3 Td (  —  AI-Powered Subtitle Translation & Editing Studio) Tj ET
+0.320 0.360 0.420 rg BT /F1 8.8 Tf 449.8 437.3 Td (Personal Project  |  2026) Tj ET
+0.320 0.360 0.420 rg BT /F1 8.8 Tf 48.0 424.3 Td (React, Vite, Tailwind CSS, Gemini API, IndexedDB, Vitest   |   ) Tj ET
+0.145 0.388 0.922 rg BT /F2 8.8 Tf 292.9 424.3 Td (Live App) Tj ET
+0.5 w 0.145 0.388 0.922 RG 292.9 422.7 m 330.9 422.7 l S
+0.320 0.360 0.420 rg BT /F1 8.8 Tf 330.9 424.3 Td (  ·  ) Tj ET
+0.145 0.388 0.922 rg BT /F2 8.8 Tf 345.7 424.3 Td (GitHub) Tj ET
+0.5 w 0.145 0.388 0.922 RG 345.7 422.7 m 376.1 422.7 l S
+0.145 0.388 0.922 rg 54.0 413.0 1.6 1.6 re f
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 410.8 Td (Built a browser-based SRT translation and editing studio integrating Google's Gemini API with character-based) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 398.0 Td (batching, short-phrase deduplication, pre-flight model checks, and multi-key RPM/concurrency rate limiting.) Tj ET
+0.145 0.388 0.922 rg 54.0 386.2 1.6 1.6 re f
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 384.0 Td (Engineered atomic IndexedDB session persistence with multi-tab stale-save conflict detection while keeping user API) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 371.2 Td (keys strictly in memory, alongside incremental batch delivery and selective retry for unfinished cues.) Tj ET
+0.145 0.388 0.922 rg 54.0 359.4 1.6 1.6 re f
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 357.2 Td (Developed a virtualized side-by-side editor \(react-virtuoso\) with local WebVTT video preview, click-to-seek cues,) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 344.4 Td (range timestamp shifting, and automated Vitest + fake-indexeddb regression coverage.) Tj ET
+0.060 0.070 0.090 rg BT /F2 10.2 Tf 48.0 325.4 Td (EcoQuest) Tj ET
+0.320 0.360 0.420 rg BT /F1 9.5 Tf 97.7 325.4 Td (  —  Full-Stack Gamified Wellness Platform) Tj ET
+0.320 0.360 0.420 rg BT /F1 8.8 Tf 445.9 325.4 Td (Academic Project  |  2025) Tj ET
+0.320 0.360 0.420 rg BT /F1 8.8 Tf 48.0 312.4 Td (JavaScript, Node.js, Express.js, MySQL, HTML, CSS, JWT   |   ) Tj ET
+0.145 0.388 0.922 rg BT /F2 8.8 Tf 297.8 312.4 Td (GitHub) Tj ET
+0.5 w 0.145 0.388 0.922 RG 297.8 310.8 m 328.2 310.8 l S
+0.145 0.388 0.922 rg 54.0 301.1 1.6 1.6 re f
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 298.9 Td (Developed a full-stack habit-tracking and wellness web application featuring gamified progression, a virtual rewards) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 286.1 Td (shop, and a dedicated administrative dashboard.) Tj ET
+0.145 0.388 0.922 rg 54.0 274.3 1.6 1.6 re f
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 272.1 Td (Implemented RESTful APIs with Express.js, normalized MySQL database operations, JWT authentication, and) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 259.3 Td (Role-Based Access Control \(RBAC\) enforcing user and administrator permissions.) Tj ET
+0.145 0.388 0.922 rg 54.0 247.5 1.6 1.6 re f
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 245.3 Td (Designed responsive interactive interfaces and integrated frontend views cleanly with backend services and) Tj ET
+0.060 0.070 0.090 rg BT /F1 9.2 Tf 64.0 232.5 Td (server-side validation.) Tj ET
 endstream
 endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [188.4 767.5 285.7 779.2] /Border [0 0 0] /A << /S /URI /URI (mailto:kmin36543@gmail.com) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [91.4 753.5 196.5 765.0] /Border [0 0 0] /A << /S /URI /URI (https://purebloodhuman.github.io/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [258.6 753.5 370.2 765.0] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/minkhantmk/) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [425.6 753.5 541.8 765.0] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Purebloodhuman) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [292.9 421.8 330.9 433.1] /Border [0 0 0] /A << /S /URI /URI (https://cuelingo-studio.vercel.app/) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [345.7 421.8 376.1 433.1] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Purebloodhuman/cuelingo-studio) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [297.8 309.9 328.2 321.2] /Border [0 0 0] /A << /S /URI /URI (https://github.com/Purebloodhuman/EcoQuest) >> >>
+endobj
 xref
-0 7
+0 14
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000251 00000 n 
-0000000321 00000 n 
-0000000396 00000 n 
+0000000307 00000 n 
+0000000404 00000 n 
+0000000506 00000 n 
+0000008039 00000 n 
+0000008187 00000 n 
+0000008341 00000 n 
+0000008502 00000 n 
+0000008658 00000 n 
+0000008816 00000 n 
+0000008988 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 14 /Root 1 0 R >>
 startxref
-4634
+9153
 %%EOF
