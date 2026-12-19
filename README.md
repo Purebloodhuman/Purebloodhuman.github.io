@@ -1,6 +1,23 @@
 # Min Khant — Developer Portfolio
 
-Personal software engineering portfolio built with **Next.js (App Router, static export)**, **TypeScript**, **Tailwind CSS**, and **UI/UX Pro Max** (*Option 1 — Swiss Obsidian & Cobalt Dark*, with Light Mode toggle).
+**Live Portfolio:** https://purebloodhuman.github.io
+
+Personal software engineering portfolio showcasing full-stack web applications, project case studies, technical stack, and downloadable resume. Built with **Next.js (App Router, static export)**, **TypeScript**, and **Tailwind CSS**, deployed automatically to **GitHub Pages**.
+
+## Links
+
+- **Portfolio:** https://purebloodhuman.github.io
+- **LinkedIn:** https://www.linkedin.com/in/minkhantmk/
+- **GitHub:** https://github.com/Purebloodhuman
+- **Email:** kmin36543@gmail.com
+
+## Highlights
+
+- **Theme:** Swiss Obsidian & Cobalt Dark (Dark default with Light Mode toggle)
+- **Featured Case Studies:**
+  - [EcoQuest](https://purebloodhuman.github.io/projects/ecoquest/) — Full-Stack Gamified Wellness Platform (`Node.js`, `Express`, `MySQL`, `JWT`)
+  - [AI SRT Translator](https://purebloodhuman.github.io/projects/ai-srt-translator/) — AI-Powered Subtitle Translation Web App (`React`, `Tailwind CSS`, `Gemini API`)
+- **Static Export Ready:** Pre-rendered HTML/CSS/JS with self-hosted Fontsource variable fonts (`Archivo`, `Space Grotesk`, `JetBrains Mono`)
 
 ## Local Development
 
@@ -11,7 +28,7 @@ npm run dev
 
 Open `http://localhost:3000` in your browser.
 
-## Static Export & Verification
+## Build & Verification
 
 ```bash
 npm run typecheck
@@ -19,18 +36,9 @@ npm run lint
 npm run build
 ```
 
-Static production files are exported to `./out/`.
-
-## Hosting on GitHub Pages (`Purebloodhuman.github.io`)
-
-1. Create a public GitHub repository named `Purebloodhuman.github.io`.
-2. Push this project to the `main` branch.
-3. In **Repository Settings → Pages**, set **Source** to **GitHub Actions**.
-4. The workflow at `.github/workflows/deploy.yml` will automatically build `./out` and deploy to `https://purebloodhuman.github.io/`.
-
 ## Customizing Content
 
-- **Profile, Education & Skills:** Edit `src/data/profile.ts`
-- **Projects & Case Studies:** Edit `src/data/projects.ts`
+- **Profile, Education & Skills:** `src/data/profile.ts`
+- **Projects & Case Studies:** `src/data/projects.ts`
 - **Downloadable Resume PDF:** Replace `public/Min_Khant_Resume.pdf` with your latest exported CV
-- **Contact Form Provider (Optional):** Add repository variables `NEXT_PUBLIC_CONTACT_ENDPOINT` (Formspree or Web3Forms URL) and `NEXT_PUBLIC_WEB3FORMS_KEY` (if using Web3Forms). When unset, the form gracefully falls back to `mailto:kmin36543@gmail.com`.
+- **Contact Form Provider (Optional):** Set GitHub repository variables `NEXT_PUBLIC_CONTACT_ENDPOINT` (Formspree or Web3Forms URL) and `NEXT_PUBLIC_WEB3FORMS_KEY` (if using Web3Forms). When unset, the form gracefully falls back to `mailto:kmin36543@gmail.com`.
