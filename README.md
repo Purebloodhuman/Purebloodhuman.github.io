@@ -16,7 +16,7 @@ Personal software engineering portfolio showcasing full-stack web applications, 
 - **Theme:** Swiss Obsidian & Cobalt Dark (Dark default with Light Mode toggle)
 - **Featured Case Studies:**
   - [EcoQuest](https://purebloodhuman.github.io/projects/ecoquest/) — Full-Stack Gamified Wellness Platform (`Node.js`, `Express`, `MySQL`, `JWT`)
-  - [CueLingo Studio](https://purebloodhuman.github.io/projects/cuelingo-studio/) — AI-Powered Subtitle Translation & Editing Studio (`React`, `Vite`, `Tailwind CSS`, `Gemini API`, `IndexedDB`, `Vitest`)
+  - [CueLingo Studio](https://purebloodhuman.github.io/projects/cuelingo-studio/) ([Live App](https://cuelingo-studio.vercel.app/)) — AI-Powered Subtitle Translation & Editing Studio (`React`, `Vite`, `Tailwind CSS`, `Gemini API`, `IndexedDB`, `Vitest`)
 - **Static Export Ready:** Pre-rendered HTML/CSS/JS with self-hosted Fontsource variable fonts (`Archivo`, `Space Grotesk`, `JetBrains Mono`)
 
 ## Local Development

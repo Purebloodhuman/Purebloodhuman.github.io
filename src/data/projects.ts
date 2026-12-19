@@ -80,6 +80,7 @@ export const projects: ProjectItem[] = [
       "A browser-based SRT translation and editing studio powered by Google's Gemini API—featuring atomic IndexedDB session storage, fault-tolerant batch recovery, local video preview, and a virtualized editor.",
     stack: ["React", "Vite", "Tailwind CSS", "Gemini API", "IndexedDB", "Vitest"],
     githubUrl: "https://github.com/Purebloodhuman/cuelingo-studio",
+    liveUrl: "https://cuelingo-studio.vercel.app/",
     overview:
       "CueLingo Studio is the rebuilt successor to AI SRT Translator, designed for translating and refining feature-length `.srt` subtitle files directly in the browser without a backend. It pairs Google's Gemini API (`@google/genai`) with character-based batching, short-phrase deduplication, local video preview via generated WebVTT tracks, atomic IndexedDB persistence, and automated regression tests.",
     role: "Creator & Full-Stack Frontend Engineer — Translation Engine, Storage Architecture, Editor UX & Test Suite",

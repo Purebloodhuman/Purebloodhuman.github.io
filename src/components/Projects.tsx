@@ -102,7 +102,7 @@ export function Projects() {
                   </ul>
 
                   {/* Card Footer Actions */}
-                  <div className="mt-6 flex items-center justify-between border-t border-[var(--color-border-subtle)] pt-4 text-sm">
+                  <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-[var(--color-border-subtle)] pt-4 text-sm">
                     <Link
                       href={`/projects/${project.slug}/`}
                       className="inline-flex items-center gap-1.5 font-semibold text-[var(--color-foreground)] transition-colors duration-200 hover:text-[var(--color-accent)]"
@@ -111,15 +111,29 @@ export function Projects() {
                       <ArrowRight size={15} weight="bold" aria-hidden="true" />
                     </Link>
 
-                    <a
-                      href={project.githubUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 font-medium text-[var(--color-muted-foreground)] transition-colors duration-200 hover:text-[var(--color-foreground)]"
-                    >
-                      <GithubLogo size={16} weight="regular" aria-hidden="true" />
-                      <span>Source</span>
-                    </a>
+                    <div className="flex items-center gap-4">
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 font-medium text-[var(--color-accent)] transition-opacity duration-200 hover:opacity-80"
+                        >
+                          <span>Live App</span>
+                          <ArrowUpRight size={15} weight="bold" aria-hidden="true" />
+                        </a>
+                      )}
+
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 font-medium text-[var(--color-muted-foreground)] transition-colors duration-200 hover:text-[var(--color-foreground)]"
+                      >
+                        <GithubLogo size={16} weight="regular" aria-hidden="true" />
+                        <span>Source</span>
+                      </a>
+                    </div>
                   </div>
                 </div>
               </article>
