@@ -8,6 +8,10 @@
    ========================================================================== */
 
 :root {
+  --font-archivo: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-space-grotesk: "Space Grotesk Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-jetbrains-mono: "JetBrains Mono Variable", ui-monospace, SFMono-Regular, monospace;
+
   /* Light Mode Palette */
   --color-background: #fafafa;
   --color-foreground: #09090b;
