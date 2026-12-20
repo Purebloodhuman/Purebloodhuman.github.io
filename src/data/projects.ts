@@ -4,7 +4,7 @@ export interface ProjectChallenge {
 }
 
 export interface ProjectItem {
-  slug: "ecoquest" | "cuelingo-studio";
+  slug: "ecoquest" | "cuelingo-studio" | "tubeforge-studio";
   index: string;
   title: string;
   tagline: string;
@@ -114,6 +114,53 @@ export const projects: ProjectItem[] = [
       { label: "AI Pipeline", value: "Batching + Recovery" },
       { label: "Persistence", value: "Atomic IndexedDB" },
       { label: "Editor & QA", value: "Virtualized + Vitest" },
+    ],
+  },
+  {
+    slug: "tubeforge-studio",
+    index: "03",
+    title: "TubeForge Studio",
+    tagline: "GPU-Accelerated Media Downloader & Whisper Subtitle Studio",
+    category: "Personal Full-Stack Desktop Web App",
+    year: "2026",
+    summary:
+      "A unified local Windows web application pairing FastAPI and React with GPU-accelerated faster-whisper transcription, yt-dlp/FFmpeg media pipelines, OpenCC Chinese normalization, and a live-streaming SRT/VTT editor.",
+    stack: ["Python", "FastAPI", "React", "Whisper CUDA", "FFmpeg", "pytest"],
+    githubUrl: "https://github.com/Purebloodhuman/tubeforge-studio",
+    liveUrl: "https://purebloodhuman.github.io/tubeforge-studio/",
+    overview:
+      "TubeForge Studio combines high-resolution YouTube video/audio downloading and local GPU-accelerated speech-to-text transcription into a single standalone desktop-mode web app. Built with a Python FastAPI backend and React frontend, it ships as both a per-user Windows installer (`.exe`) and portable ZIP with automatic NVIDIA CUDA vs. CPU detection—requiring zero Node.js setup for end users.",
+    role: "Creator & Full-Stack Systems Engineer — FastAPI Concurrency, GPU Whisper Pipeline, React Live Editor & Windows Installer",
+    highlights: [
+      "Engineered local GPU & CPU `faster-whisper` transcription (`small`, `medium`, `large-v3-turbo`, `large-v3`) tuned for 6 GB VRAM using `int8_float16`, language-safe batched GPU inference, Silero VAD, OpenCC Simplified/Traditional conversion, and `jieba` word-aware cue splitting.",
+      "Built a live-streaming SRT/VTT editor where transcribed cues appear in real time as Whisper finishes each segment, with cue-by-cue editing, Raw `.srt` view, Find & Replace, and UTF-8 BOM export.",
+      "Implemented up to 3 concurrent YouTube media downloads (up to 4K/60fps MP4/WebM & MP3/M4A via `yt-dlp` + FFmpeg) running independently alongside a dedicated GPU Whisper queue, with mid-download Abort and instant temp cleanup.",
+      "Added instant 0 ms paste inspection backed by a 5-minute metadata cache, merged manual/auto YouTube caption tracks with Pinyin detection, and zero-copy native local file picking.",
+      "Packaged a per-user Windows Inno Setup `.exe` installer and portable ZIP with `setup.ps1` auto-detecting NVIDIA GPUs (`nvidia-smi`) for conditional CUDA 12 installation, backed by `pytest` backend tests.",
+    ],
+    architecture: [
+      "FastAPI backend orchestrating independent async download workers (up to 3 parallel `yt-dlp`/FFmpeg jobs) isolated from a dedicated GPU/CPU `faster-whisper` transcription queue to prevent VRAM contention.",
+      "Real-time progress and live cue streaming from FastAPI to the React frontend powering a 24-segment pipeline meter (download → FFmpeg merge → ready) and incremental subtitle rendering.",
+      "Self-bootstrapping Windows distribution (`start.bat` + `setup.ps1` + Inno Setup) that provisions Python `.venv`, detects `nvidia-smi` for CUDA 12 vs. CPU `int8` execution, and launches in standalone Edge/Chrome app mode.",
+    ],
+    challenges: [
+      {
+        challenge:
+          "Running large Whisper models locally on consumer 6 GB VRAM GPUs without out-of-memory crashes while supporting CPU-only Windows machines cleanly.",
+        solution:
+          "Configured `faster-whisper` with `int8_float16` quantization, single-pass language detection, an in-app Compute Device selector (`Auto` / `GPU CUDA` / `CPU int8`), smart model defaults (`large-v3-turbo` on GPU, `small` on CPU), and conditional CUDA installation in `setup.ps1`.",
+      },
+      {
+        challenge:
+          "Preventing long transcription runs from blocking media downloads or leaving orphaned temporary files when a user cancels mid-transfer.",
+        solution:
+          "Separated media download concurrency (3 slots) from the dedicated Whisper queue, added real-time cancellation hooks for mid-download Abort, and ensured immediate temp directory cleanup on completion or abort.",
+      },
+    ],
+    metrics: [
+      { label: "Backend & AI", value: "FastAPI + Whisper CUDA" },
+      { label: "Concurrency", value: "3x Media + GPU Queue" },
+      { label: "Distribution", value: "Windows .exe + pytest" },
     ],
   },
 ];

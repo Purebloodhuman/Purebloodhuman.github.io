@@ -17,6 +17,7 @@ Personal software engineering portfolio showcasing full-stack web applications, 
 - **Featured Case Studies:**
   - [EcoQuest](https://purebloodhuman.github.io/projects/ecoquest/) — Full-Stack Gamified Wellness Platform (`Node.js`, `Express`, `MySQL`, `JWT`)
   - [CueLingo Studio](https://purebloodhuman.github.io/projects/cuelingo-studio/) ([Live App](https://cuelingo-studio.vercel.app/)) — AI-Powered Subtitle Translation & Editing Studio (`React`, `Vite`, `Tailwind CSS`, `Gemini API`, `IndexedDB`, `Vitest`)
+  - [TubeForge Studio](https://purebloodhuman.github.io/projects/tubeforge-studio/) ([Download Page](https://purebloodhuman.github.io/tubeforge-studio/)) — GPU-Accelerated Media Downloader & Whisper Subtitle Studio (`Python`, `FastAPI`, `React`, `Whisper CUDA`, `FFmpeg`, `pytest`)
 - **Static Export Ready:** Pre-rendered HTML/CSS/JS with self-hosted Fontsource variable fonts (`Archivo`, `Space Grotesk`, `JetBrains Mono`)
 
 ## Local Development

@@ -63,7 +63,7 @@ export const profile = {
     },
     {
       category: "Frameworks & Web",
-      items: ["React.js", "Next.js", "Node.js", "Express.js", "Django", "Tailwind CSS", "REST APIs"],
+      items: ["React.js", "Next.js", "Vite", "Node.js", "Express.js", "FastAPI", "Django", "Tailwind CSS", "REST APIs"],
     },
     {
       category: "Databases",
@@ -71,7 +71,7 @@ export const profile = {
     },
     {
       category: "Tools & Testing",
-      items: ["Git", "GitHub", "VS Code", "Postman", "Playwright"],
+      items: ["Git", "GitHub", "VS Code", "Postman", "Playwright", "Vitest", "pytest"],
     },
     {
       category: "Engineering Practices",

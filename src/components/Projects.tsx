@@ -43,18 +43,37 @@ export function Projects() {
 
         {/* Project Cards Grid */}
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
-          {projects.map((project, idx) => (
-            <Reveal key={project.slug} delayMs={idx * 80}>
-              <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-[var(--color-border)] bg-[var(--color-card)] transition-colors duration-200 hover:border-[var(--color-accent)]/60">
-                <Link
-                  href={`/projects/${project.slug}/`}
-                  aria-label={`Read ${project.title} case study`}
-                  className="block focus-visible:outline-none"
+          {projects.map((project, idx) => {
+            const isFeaturedWide = projects.length % 2 === 1 && idx === projects.length - 1;
+            return (
+              <Reveal
+                key={project.slug}
+                delayMs={idx * 80}
+                className={isFeaturedWide ? "md:col-span-2" : undefined}
+              >
+                <article
+                  className={`group flex h-full flex-col overflow-hidden rounded-xl border border-[var(--color-border)] bg-[var(--color-card)] transition-colors duration-200 hover:border-[var(--color-accent)]/60 ${
+                    isFeaturedWide ? "md:grid md:grid-cols-12" : ""
+                  }`}
                 >
-                  <ProjectPreviewGraphic slug={project.slug} />
-                </Link>
+                  <Link
+                    href={`/projects/${project.slug}/`}
+                    aria-label={`Read ${project.title} case study`}
+                    className={`block focus-visible:outline-none ${
+                      isFeaturedWide ? "md:col-span-6 md:h-full" : ""
+                    }`}
+                  >
+                    <ProjectPreviewGraphic
+                      slug={project.slug}
+                      horizontal={isFeaturedWide}
+                    />
+                  </Link>
 
-                <div className="flex flex-1 flex-col p-6">
+                  <div
+                    className={`flex flex-1 flex-col p-6 ${
+                      isFeaturedWide ? "md:col-span-6 md:p-7" : ""
+                    }`}
+                  >
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--color-muted-foreground)]">
@@ -136,9 +155,10 @@ export function Projects() {
                     </div>
                   </div>
                 </div>
-              </article>
-            </Reveal>
-          ))}
+                </article>
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>
